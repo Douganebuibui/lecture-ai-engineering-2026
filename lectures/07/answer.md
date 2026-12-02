@@ -56,7 +56,20 @@
 - STEP 5 の Lambda のログ（STEP 5 の手順 7 のコマンドで表示された行）：
 
 ```text
+Plan: 0 to add, 0 to change, 36 to destroy.
 
+Changes to Outputs:
+  - api_gateway_url            = "https://znreib2gy8.execute-api.us-east-1.amazonaws.com/prod/" -> null
+  - aws_account_id             = "219609271797" -> null
+  - aws_region                 = "us-east-1" -> null
+  - chat_api_endpoint          = "https://znreib2gy8.execute-api.us-east-1.amazonaws.com/prod/chat" -> null
+  - chat_lambda_function_name  = "simplechat-chat" -> null
+  - cloudfront_distribution_id = "E31NB384RH7Y6P" -> null
+  - cloudfront_url             = "https://dxs71a2rkainb.cloudfront.net" -> null
+  - model_id                   = "us.amazon.nova-lite-v1:0" -> null
+  - user_pool_client_id        = "5he6s3jmq7lce0tckiohf7fba4" -> null
+  - user_pool_id               = "us-east-1_Vxtnl69mH" -> null
+  - website_bucket_name        = "simplechat-web-5e38fba20c5d2d0c9bfd4c67f8" -> null
 ```
 
 - 気づき・疑問：
